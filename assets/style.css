@@ -186,6 +186,24 @@ ol.biz li {
   font-size: .94rem;
 }
 
+/* --- contact --- */
+
+.cta { margin: 22px 0 14px; }
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+}
+
+.btn:hover { opacity: .88; }
+
+.sub { font-size: .9rem; color: var(--muted); }
+
 /* --- notice (koukoku) --- */
 
 .notice {
