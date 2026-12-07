@@ -422,3 +422,9 @@ footer a { color: var(--muted); }
 .profile { margin-top: 28px; }
 .profile h3 { margin: 0 0 6px; font-size: 1rem; letter-spacing: .04em; }
 .profile p { font-size: .93rem; color: var(--muted); margin: 0; }
+
+.profile h3 { display: flex; align-items: center; gap: 10px; }
+.sns-link { display: inline-flex; color: #0a66c2; border-radius: 4px; }
+.sns-link:hover { opacity: .8; }
+.sns-link:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { .sns-link { color: #70b5f9; } }
