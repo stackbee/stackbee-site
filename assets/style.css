@@ -384,3 +384,41 @@ footer p {
 }
 
 footer a { color: var(--muted); }
+
+/* --- 技術支援：StackBee Learning より一段静かに。紺の縁だけ --- */
+
+.support-card {
+  margin-top: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--ink);
+  border-radius: 14px;
+  padding: clamp(24px, 4vw, 36px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .support-card { border-left-color: var(--teal); }
+}
+
+.support-card h3 {
+  margin: 0 0 4px;
+  font-size: clamp(1.2rem, 2.2vw, 1.4rem);
+  letter-spacing: .03em;
+  line-height: 1.4;
+}
+
+.support-card .lead { margin: 0 0 18px; font-size: .95rem; color: var(--muted); font-weight: 600; }
+
+.support-list { margin: 0; }
+.support-list dt { font-weight: 700; font-size: .98rem; margin-top: 16px; }
+.support-list dt:first-child { margin-top: 0; }
+.support-list dd { margin: 4px 0 0; font-size: .93rem; color: var(--muted); max-width: 40em; }
+
+.support-card .actions { margin: 22px 0 0; }
+.support-card .text-link { font-weight: 600; font-size: .94rem; color: var(--link); }
+
+/* --- 代表の紹介 --- */
+
+.profile { margin-top: 28px; }
+.profile h3 { margin: 0 0 6px; font-size: 1rem; letter-spacing: .04em; }
+.profile p { font-size: .93rem; color: var(--muted); margin: 0; }
