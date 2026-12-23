@@ -23,6 +23,7 @@ URL を変更する場合は**変更登記が必要**になるため、パスは
 index.html          会社概要・事業内容
 koukoku/index.html  電子公告
 privacy/index.html  プライバシーポリシー（アクセス解析の外部送信を含む）
+notice/index.html   お知らせ（StackBee Learning の事故などの続報の場所。消さない）
 assets/style.css    スタイル（外部依存なし）
 CNAME               カスタムドメイン設定（stack-bee.io）
 ```
@@ -65,6 +66,13 @@ git clone https://github.com/stackbee/stackbee-site.git
 git commit -am "update"
 git push
 ```
+
+## お知らせの掲載
+
+`/notice/` は、StackBee Learning の足元のリンクと、事故のお知らせのメールの行き先。**パスを動かさない・消さない。** ふだんは「現在、お知らせはありません。」と出す。
+
+- このリポジトリは公開なので、**下書きや決まる前の文は、枝も含めて push しない**（push した時点で読める）。載せる文だけを `main` に入れる。
+- このページには、アクセス解析のタグを入れない（お知らせを読みに来た人を計測しない）。
 
 ## 決算公告の掲載手順
 
