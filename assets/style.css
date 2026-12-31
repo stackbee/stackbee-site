@@ -419,7 +419,9 @@ footer a { color: var(--muted); }
 
 /* --- 代表の紹介 --- */
 
-.profile { margin-top: 28px; }
+.profile { margin-top: 28px; display: flex; align-items: flex-start; gap: 20px; }
+.profile-photo { flex: none; width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
+@media (max-width: 560px) { .profile { gap: 14px; } .profile-photo { width: 72px; height: 72px; } }
 .profile h3 { margin: 0 0 6px; font-size: 1rem; letter-spacing: .04em; }
 .profile p { font-size: .93rem; color: var(--muted); margin: 0; }
 
