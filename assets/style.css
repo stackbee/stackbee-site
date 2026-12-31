@@ -561,6 +561,10 @@ html:has(.work:popover-open) { overflow: hidden; }
 .work ul { margin: 0; padding-left: 1.3em; font-size: .93rem; line-height: 1.8; }
 .work li + li { margin-top: 6px; }
 .work li b { margin-right: .8em; }
+.work .work-links { padding: 0; list-style: none; }
+.work-links a { display: inline-block; padding: 3px 0; font-weight: 700; color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+.work-links a::after { content: " ↗" / ""; }
+.work-links span { display: block; line-height: 1.6; }
 .work .work-note { margin-top: 18px; }
 .work-ask { margin-top: 24px; padding: 16px 20px; background: var(--surface); border-radius: 10px; }
 .work-ask h4 { margin-top: 0; }
