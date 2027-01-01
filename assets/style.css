@@ -622,3 +622,13 @@ html:has(.work:popover-open) { overflow: hidden; }
 .certs p { margin: 0; min-width: 0; font-size: .82rem; line-height: 1.6; color: var(--muted); }
 .certs strong { display: block; font-size: .92rem; line-height: 1.45; color: var(--text); }
 @media (max-width: 560px) { .certs { grid-template-columns: 1fr; } }
+
+/* --- 言語の切り替えと、英語版（/en/） --- */
+
+nav .lang { padding: 3px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); }
+nav .lang:hover { border-color: var(--honey); }
+html[lang="en"] body { line-height: 1.7; letter-spacing: 0; }
+html[lang="en"] .hero h1 { line-height: 1.25; letter-spacing: -.01em; }
+html[lang="en"] h2 .ja, html[lang="en"] h3, html[lang="en"] .brand strong { letter-spacing: 0; }
+html[lang="en"] .brand span { letter-spacing: .1em; }
+html[lang="en"] .stats b { font-size: clamp(1.4rem, 3.6vw, 1.9rem); }

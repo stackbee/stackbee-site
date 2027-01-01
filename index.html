@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<script>
+  // 最初に開いたときの言語を決める。前に選んだ言語 → ブラウザの言語の順。日本語が無ければ英語版へ。
+  // サイト内から来たときと、検索エンジンの巡回では動かさない。
+  (function(){
+    if (document.referrer.indexOf(location.origin + '/') === 0) return;
+    if (/bot|crawl|spider|slurp|inspection|lighthouse/i.test(navigator.userAgent)) return;
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'ja'];
+    var ja = langs.some(function(l){ return /^ja\b/i.test(l); });
+    if (saved === 'en' || (saved !== 'ja' && !ja)) location.replace('/en/' + location.search + location.hash);
+  })();
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9G8NY8YDXZ"></script>
 <script>
@@ -14,7 +27,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>株式会社スタックビー</title>
 <meta name="description" content="株式会社スタックビー。Azure の学習サービス、業務のシステム開発、AI を使った業務改善、研修会社さまとの協業。クラウドと AI を、学ぶところから仕事で使えるところまでお手伝いします。">
-<link rel="stylesheet" href="/assets/style.css?v=20270101a">
+<link rel="canonical" href="https://stack-bee.io/">
+<link rel="alternate" hreflang="ja" href="https://stack-bee.io/">
+<link rel="alternate" hreflang="en" href="https://stack-bee.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://stack-bee.io/">
+<link rel="stylesheet" href="/assets/style.css?v=20270101b">
 <meta property="og:title" content="株式会社スタックビー">
 <meta property="og:description" content="Azure の学習サービス、業務のシステム開発、AI を使った業務改善、研修会社さまとの協業。クラウドと AI を、学ぶところから仕事で使えるところまでお手伝いします。">
 <meta property="og:type" content="website">
@@ -35,6 +52,7 @@
       <a href="#contact">ご相談</a>
       <a href="#about">会社概要</a>
       <a href="/koukoku/">電子公告</a>
+      <a class="lang" href="/en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>
     </nav>
   </div>
 </header>
