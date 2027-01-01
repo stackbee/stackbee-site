@@ -20,7 +20,8 @@ URL を変更する場合は**変更登記が必要**になるため、パスは
 ## 構成
 
 ```
-index.html          会社概要・事業内容
+index.html          会社概要・事業内容・会社の実績
+profile/index.html  代表の経歴と、個人の実績（会社の設立前の仕事）、認定資格の一覧
 koukoku/index.html  電子公告
 privacy/index.html  プライバシーポリシー（アクセス解析の外部送信を含む）
 notice/index.html   お知らせ（StackBee Learning の事故などの続報の場所。消さない）
